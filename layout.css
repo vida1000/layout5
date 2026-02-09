@@ -1,0 +1,30 @@
+/******** reset ********/
+img {
+  width: 100%;
+  align-self: stretch;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .grid_4col_1-1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+  }
+  .img1 {
+    grid-column: 1 / span 2;
+    grid-row: 1 / span 2;
+  }
+  .img2 {
+    grid-column: 3 / span 2;
+    grid-row: 2 / span 2;
+  }
+  .img3 {
+    grid-column: 3 / span 1;
+    grid-row: 1 / span 1;
+  }
+  .img4 {
+    grid-column: 4 / span 2;
+    grid-row: 1 / span 2;
+  }
+}
